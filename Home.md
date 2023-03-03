@@ -14,7 +14,7 @@
 >  _Este es el [Cv](https://jalcacer.github.io/2020-2021-CSAAI-Practicas/P1/)_* 
 
 ## Descripción Técnica
-**HP PAVILION **
+**HP PAVILION**
 |    CPU       |GPU |RAM  |PANEL | SSD|
 |---------|-------|------|------|------|
 |  Intel(R) Core(TM) i7-10750H|   NVIDIA GeForce GTX 1650 Ti   |  16,0 GB |   15.6 inch 1920x1080  |  1TB SSD   |
