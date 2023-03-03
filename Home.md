@@ -22,14 +22,14 @@
 ***
 
 
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
+
 ## ENLACES
 [Pág Principal ](https://github.com/Jalcacer)
 
 ***
-* Enlaces: Recopilación de enlaces externos que consideres imporatantes, relacionados con la información contenida en esta página principal
+
 
 ## LICENCIA
 ![](https://protecciondatos-lopd.com/empresas/wp-content/uploads/2021/05/licencias-creative-commons-01.png)
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By- 
-  SA)iki/Ejercicio2-img1.gif)
+
+* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
