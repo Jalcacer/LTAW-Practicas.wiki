@@ -5,8 +5,8 @@
 ***
 
 # Indice
-> 1. CV
-> 1. Descripción tecnica 
+> 1. [CV](https://github.com/Jalcacer/LTAW-Practicas/wiki#indice)
+> 1. [Descripción Técnica](https://github.com/Jalcacer/LTAW-Practicas/wiki#indice)
 > 1. Enlaces
 > 1. Licencia
 ***
