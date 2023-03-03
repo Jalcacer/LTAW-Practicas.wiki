@@ -2,19 +2,25 @@
 
 
 ![](https://www.synoforum.com/media/welcome-gif.2814/full)
-
-
-
-
-
+***
 
 # Indice
- 1. CV
- 2. Descripción tecnica 
- 3. Enlaces
- 4. Licencia
- 
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
+> 1. CV
+> 1. Descripción tecnica 
+> 1. Enlaces
+> 1. Licencia
+***
+## CV
+>  _Este es el [Cv](https://jalcacer.github.io/2020-2021-CSAAI-Practicas/P1/)_* 
+
+## Descripción Técnica
+**HP PAVILION **
+|    CPU       |GPU |RAM  |PANEL | SSD|
+|---------|-------|------|------|------|
+|  Intel(R) Core(TM) i7-10750H|   NVIDIA GeForce GTX 1650 Ti   |  16,0 GB |   15.6 inch 1920x1080  |  1TB SSD   |
+
+***
+
 * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 * Enlaces: Recopilación de enlaces externos que consideres imporatantes, relacionados con la información contenida en esta página principal
