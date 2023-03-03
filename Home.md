@@ -8,7 +8,7 @@
 > 1. [CV](https://github.com/Jalcacer/LTAW-Practicas/wiki#indice)
 > 2. [Descripción Técnica](https://github.com/Jalcacer/LTAW-Practicas/wiki#indice)
 > 3. [Enlaces](https://github.com/Jalcacer/LTAW-Practicas/wiki#enlaces)
-> 4. [Licencia]([Licencia](https://github.com/Jalcacer/LTAW-Practicas/wiki#Licencia))
+> 4. [Licencia](https://github.com/Jalcacer/LTAW-Practicas/wiki#licencia)
 ***
 ## CV
 >  _Este es el [Cv](https://jalcacer.github.io/2020-2021-CSAAI-Practicas/P1/)_* 
